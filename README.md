@@ -22,4 +22,4 @@ A robotics software engineer from Egypt <img src="https://raw.githubusercontent.
 
 <br>
 
-📫 [LinkedIn](https://www.linkedin.com/in/mahmoudnasif) or [mahmoud.nasif@ieee.org](mailto:mahmoud.nasif@ieee.org)
+<a href="https://www.linkedin.com/in/mahmoudnasif"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/linkedin-light.svg" height="38" alt="LinkedIn"></picture></a> <a href="mailto:mahmoud.nasif@ieee.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/email-dark.svg"><img src="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/email-light.svg" height="38" alt="Email mahmoud.nasif@ieee.org"></picture></a>
