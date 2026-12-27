@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Mahmoud Nasif, robotics software engineer, next to drawings of a small lab robot arm, the Lumi desk robot and a Husky mobile robot with a UR5e arm">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/banner-light.svg" width="100%" alt="Mahmoud Nasif, robotics software engineer, next to drawings of a small lab robot arm, the Lumi desk robot and a Husky mobile robot with a UR5e arm">
 </picture>
 
 ### Hey, I'm Mahmoud 👋
@@ -17,8 +17,8 @@ A robotics software engineer from Egypt 🇪🇬, living in Hamburg, Germany �
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
-  <img src="assets/tools-light.svg" width="100%" alt="ROS 2, Python, C++, NVIDIA Jetson, Linux, Docker, ESP32, Git">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/tools-dark.svg">
+  <img src="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/tools-light.svg" width="100%" alt="ROS 2, Python, C++, NVIDIA Jetson, Linux, Docker, ESP32, Git">
 </picture>
 
 <br>
