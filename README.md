@@ -1,40 +1,26 @@
-<img height="300" width="1500" alt="Robotics" src="https://user-images.githubusercontent.com/98699016/235197391-88aeba38-c413-46fe-b4d1-4404ce258f6d.png">
-<h1 align="center">Hey❤️I'm Mahmoud Nasif</h1>
-<h3 align="center">A passionate Robotics Engineer from Egypt🇪🇬</h3>
-<h4 align="center">Now⏱️ I am a Mechatronics Master’s student @ TUHH, Hamburg, Germany🇩🇪</h4>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Mahmoud Nasif, robotics software engineer, next to drawings of a small lab robot arm, the Lumi desk robot and a Husky mobile robot with a UR5e arm">
+</picture>
 
+### Hey, I'm Mahmoud 👋
 
-<img align="right" height="350" width="300" alt="Robotics" src="https://user-images.githubusercontent.com/98699016/235193647-6d9c741d-a7ce-4798-9034-e3fa7eb06a4d.gif">
+A robotics software engineer from Egypt 🇪🇬, living in Hamburg, Germany 🇩🇪
 
+- 🔭 Working on lab robots at **bAhead**: ROS 2 behaviours and the NVIDIA Jetson fleet behind them
+- 🎓 Finishing my **M.Sc. in Mechatronics** at TUHH, teaching simulated robots to follow plain instructions
+- 🐰 Building [**Lumi**](https://github.com/mahmoud-nasif/lumi), a desk robot that listens, talks back and pulls faces
+- 🤝 Founder and first chair of the **IEEE RAS Germany** chapter
+- 💬 Ask me about ROS 2, Jetson, embedded Linux and Docker
+- 🤖 Robot addict, and I still love memes
 
-- 🔭 I’m currently working as **Robotics Software Developer @ bAhead GmbH, Hamburg, Germany**
+<br>
 
-- 🌱 I’m currently learning **Advanced ROS and Computer Vision Applications**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+  <img src="assets/tools-light.svg" width="100%" alt="ROS 2, Python, C++, NVIDIA Jetson, Linux, Docker, ESP32, Git">
+</picture>
 
-- 💬 Ask me about **C/C++, Python, Linux, ROS, Embedded Linux, Raspberry Pi/Jetson Nano, Software Design**
+<br>
 
-- 📫 How to reach me **mahmoudnasif01@gmail.com**
-
-- 📄 Know about my experiences [My CV](https://drive.google.com/file/d/1nSCkuMXIUFEbgmGuIEjetBcLott_ZMmO/view?usp=sharing)
-
-- 🤖 Robots Addicted **,I love Memes a lot ^^**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/mahmoudnasif" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mahmoudnasif" height="30" width="40" /></a>
-<a href="https://fb.com/mahmoud.nasif20" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mahmoud.nasif20" height="30" width="40" /></a>
-<a href="https://discordapp.com/users/720730987524390986" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="3484" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-<a href="https://www.arm.com" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/ARM_logo.svg/2560px-ARM_logo.svg.png" alt="ARM" width="80" height="40"/> </a> 
-<a href="https://www.ros.org" target="_blank" rel="noreferrer"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-hrolBdL0DL0_BbVWCvtUsZY2T6-BwvblH7NIRu1u3w&s" alt="ROS" width="100" height="40"/> </a>
-<a href="https://www.raspberrypi.org/" target="_blank" rel="noreferrer"> <img src="https://www.raspberrypi.com/app/uploads/2020/06/raspberrry_pi_logo.png" alt="Raspberry Pi" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a></p>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=mahmoud-nasif&show_icons=true&locale=en&layout=compact" alt="mahmoud-nasif" /></p>
+📫 [LinkedIn](https://www.linkedin.com/in/mahmoudnasif) or [mahmoud.nasif@ieee.org](mailto:mahmoud.nasif@ieee.org)
