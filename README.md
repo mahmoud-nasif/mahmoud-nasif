@@ -7,17 +7,20 @@
 
 A robotics software engineer from Egypt <img src="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/flag-egypt.svg" height="14" alt="Egyptian flag">, living in Hamburg, Germany <img src="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/flag-germany.svg" height="14" alt="German flag">
 
-- 🔭 Working on lab robots at **bAhead**: ROS 2 behaviours and the NVIDIA Jetson fleet behind them
+- 🔭 Full ownership of the NVIDIA Jetson fleet and cloud infrastructure at **bAhead**
 - 🎓 **M.Sc. in Mechatronics** at TUHH: robotics, autonomous systems and computer vision
+- 🚀 CI/CD pipelines, automated device setup and remote monitoring for robots in the field
+- 🧠 Exploring vision language models that turn plain instructions into robot plans
+- 🔧 Maker at heart: 3D printing, soldering and PCB design
+- 🧩 From the solder joint to the cloud: I build the hardware, write the software and connect the two
 - 🛠️ I like the part after the demo: getting a robot to keep working when no engineer is watching
-- 💬 Ask me about ROS 2, Jetson, embedded Linux and Docker
 - 🤖 Robot addict, and I still love memes
 
 <br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/tools-dark.svg">
-  <img src="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/tools-light.svg" width="100%" alt="ROS 2, Python, C++, NVIDIA Jetson, Linux, Docker, ESP32, Git">
+  <img src="https://raw.githubusercontent.com/mahmoud-nasif/mahmoud-nasif/main/assets/tools-light.svg" width="100%" alt="ROS 2, MoveIt 2, Nav2, computer vision, NVIDIA Jetson, ESP32, Arm, PCB design, Linux, Python, C++, Java, Bash, Docker, Jenkins, AWS, 3D printing, Git">
 </picture>
 
 <br>
